@@ -16,8 +16,8 @@ Retail Store Product Sales Dataset from Kaggle. 15,000 rows, 10 columns. It is s
 Full report: [Retail_Performance_Analysis.pdf](Retail_Performance_Analysis.pdf)
 
 ## Screenshots
-![Overview](RPD_image/Main_Dashboard_Page1.png)
-![Price analysis](RPD_image/Main_Dashboard_Page2.png)
+![Overview](Main_Dashboard_Page1.png)
+![Price analysis](Main_Dashboard_Page2.png)
 
 I started with a Matplotlib mock dashboard: [RPD_Mock_Dashboard.png](RPD_Mock_Dashboard.png)
 
